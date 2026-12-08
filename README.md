@@ -13,7 +13,7 @@ Proyek UAS mata kuliah **Pembelajaran Mesin**, Universitas Atma Jaya Yogyakarta,
 | A — Klasifikasi | VARK | 64 indikator 0/1 (16 skenario × V/A/R/K) | `label_vark` (Visual / Aural / Read/Write / Kinesthetic / Seri) | SVM vs Random Forest | SVM (RBF) |
 | B — Regresi | Felder–Silverman | 32 item Likert 1–5 | `ipk` (numerik 0–4) | Linear Regression vs Random Forest Regressor | Random Forest |
 
-**Aplikasi Streamlit:** [ISI tautan deployment] · **Repository:** [ISI tautan repository]
+**Aplikasi Streamlit:** https://projectmachinelearning-kl8zaj5r4yw5jtctezfru7.streamlit.app/ · **Repository:** https://github.com/Xtech-RC/Project_Machine_Learning
 
 ## Struktur folder
 
