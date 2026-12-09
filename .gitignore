@@ -8,3 +8,9 @@ __pycache__/
 
 # File kunci sementara Microsoft Office
 ~$*
+
+# Virtual environment lokal (dibuat ulang dari requirements.txt)
+.venv/
+
+# Sumber Word laporan (yang dikumpulkan cukup Laporan_UAS.pdf)
+Laporan_UAS.docx
